@@ -1,0 +1,10 @@
+What is Java?|A high-level object-oriented programming language
+What is OOP?|Object-Oriented Programming
+What is a class?|A blueprint for creating objects
+What is an object?|An instance of a class
+What is inheritance?|A mechanism where one class acquires properties of another
+What is encapsulation?|Hiding data and providing access through methods
+What is polymorphism?|Ability of methods to take many forms
+What is abstraction?|Hiding implementation details and showing only functionality
+What is a constructor?|A method used to initialize objects
+What is a method?|A function defined inside a class
